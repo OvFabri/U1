@@ -1,0 +1,6 @@
+JDK: openjdk 25.0.4.1 2026-08-18 LTS
+Maven: Apache Maven 3.9.11
+Pruebas: Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+Reto con SERVER_PORT=8081: Tomcat started on port 8081 (http); GET / -> HTTP 404 (servidor accesible; aún no existe ruta raíz)
+Restauración: application.properties conserva server.port=8080; Tomcat started on port 8080 (http); GET / -> HTTP 404 (servidor accesible; aún no existe ruta raíz)
+Rama: reto/u01-puerto-externo
